@@ -1,5 +1,3 @@
-# Getting Started with Experimental Platform
-
 This page assumes that you successfully deployed your first "hello world" app.
 
 ## Persist data
