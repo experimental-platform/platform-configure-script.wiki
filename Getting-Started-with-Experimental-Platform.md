@@ -6,9 +6,8 @@ Files that were written by your app will be deleted after your next push unless 
 
 ### Examples
 
-* [Dockerfile with MySQL](tbd)
-* [MySQL, Apache and PHP](https://github.com/experimental-platform/docker-mysql-apache-php-example)
 * [Storing JSON files via node.js](https://github.com/experimental-platform/toilet-status/blob/master/index.js)
+* [MySQL, Apache and PHP](https://github.com/experimental-platform/docker-mysql-apache-php-example)
 
 ## SSH into your app
 
