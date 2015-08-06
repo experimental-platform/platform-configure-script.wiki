@@ -31,22 +31,8 @@ docker exec -it <container-id> bash
 
 ## Logs
 
-SSH into your box:
-
 ```shell
-ssh platform@your-machine.local # default password is 'geheim'
-```
-
-Copy the container id of your app
-
-```shell
-docker ps
-```
-
-Tail -f your app's logs
-
-```shell
-docker logs -f <container-id>
+ssh -p 8022 dokku@<your-box>.local logs <your-app-name> -t
 ```
 
 ## Update your machine
