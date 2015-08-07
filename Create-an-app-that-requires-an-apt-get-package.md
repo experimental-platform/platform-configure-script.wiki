@@ -2,7 +2,7 @@ This example shows how you can create a Rails app that requires an apt-get packa
 
 ## 1. Clone the rails-hello-world example
 
-```shell
+```
 git clone git@github.com:experimental-platform/rails-hello-world.git
 cd rails-hello-world
 ```
@@ -25,7 +25,7 @@ lshw
 
 ## 4. Add git remote and deploy
 
-```shell
+```
 git remote add platform ssh://dokku@<your-platform>.local:8022/rails-apt-test
 git push platform master
 ```
