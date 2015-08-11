@@ -3,6 +3,7 @@ This page assumes that you successfully deployed your first "hello world" app.
 ## Persist data
 
 Files that were written by your app will be deleted after your next push unless they are stored in ``/data``.
+The [Rails example](https://github.com/experimental-platform/rails-hello-world/blob/master/config/database.yml#L25) already stores the sqlite file there.
 
 ### Examples
 
@@ -41,4 +42,14 @@ Either use the button in the frontend under "Configuration" or ssh into the box 
 
 ```shell
 sudo /opt/bin/platform-configure
+```
+
+## Reset experimental platform
+
+**Please note:** This will delete all apps and their corresponding data.
+
+```
+rm -rf /etc/protonet
+rm -rf /data
+reboot
 ```
