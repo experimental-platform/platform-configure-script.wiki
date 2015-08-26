@@ -1,6 +1,11 @@
 ## apt-packages File
 
-Experimental platform uses the [dokku apt plugin](https://github.com/F4-Group/dokku-apt). Simply add a file named ``apt-packages`` to the root of your app that lists the required packages.
+Experimental platform uses the [dokku apt plugin](https://github.com/F4-Group/dokku-apt). Simply add a file named ``apt-packages`` to the root of your app that lists the required packages. The packages are installed at the beginning during deploy/push of your app.
+
+```
+graphicsmagick
+lsusb
+```
 
 ## Example
 
