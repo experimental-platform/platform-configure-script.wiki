@@ -20,7 +20,7 @@ If you get this error during deploy:
 remote: <app-name> is currently being deployed or locked. Waiting...
 ```
 
-Just go to the web interface and deleted the app and try again.
+Just go to the web interface and delete the app and try again.
 
 ## Update hangs
 
