@@ -11,3 +11,21 @@ rm /etc/protonet/password
 ```
 
 Now go to the admin UI of your box, there you will be greeted by the setup wizard where you can set a new password.
+
+## Deployment of app hangs
+
+If you get this error during deploy:
+
+```
+remote: <app-name> is currently being deployed or locked. Waiting...
+```
+
+Just go to the web interface and deleted the app and try again.
+
+## Update hangs
+
+The update mechanism over the web interface is currently buggy. [SSH into your box](https://github.com/experimental-platform/platform-configure-script/wiki/Getting-Started-with-Experimental-Platform#ssh-into-your-app) and update it via command line:
+
+```shell
+sudo /opt/bin/platform-configure
+```
