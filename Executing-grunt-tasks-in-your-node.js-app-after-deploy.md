@@ -2,7 +2,7 @@ Open your package.json and add a ``postinstall`` hook to the ``scripts``section:
 
 ```javascript
 {
-  "name": "node-js-sample",
+  "name": "my-platform-app",
   "scripts": {
     "start": "node index.js",
     "postinstall": "grunt my-grunt-task"
