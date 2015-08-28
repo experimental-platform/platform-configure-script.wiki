@@ -13,4 +13,4 @@ An example app that uses node.js and GraphicsMagick can be found [here](https://
 
 ## Advanced
 
-Custom apt repositories and deb packages [are also supported](https://github.com/F4-Group/dokku-apt/blob/master/README.md).
+Custom apt repositories and deb packages [are also supported](https://github.com/F4-Group/dokku-apt/blob/master/README.md#apt-packages).
