@@ -4,6 +4,7 @@ Experimental platform uses the [dokku apt plugin](https://github.com/F4-Group/do
 
 ```
 graphicsmagick
+ffmpegthumbnailer
 usbutils
 ```
 
