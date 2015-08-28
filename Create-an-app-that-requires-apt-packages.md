@@ -4,7 +4,7 @@ Experimental platform uses the [dokku apt plugin](https://github.com/F4-Group/do
 
 ```
 graphicsmagick
-lsusb
+usbutils
 ```
 
 ## Example
