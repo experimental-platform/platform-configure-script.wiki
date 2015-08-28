@@ -7,7 +7,7 @@ _This is work in progress_
 
 ## Tutorials
 
-* [Creating an app that requires apt packages](https://github.com/experimental-platform/platform-configure-script/wiki/Create-an-app-that-requires-an-apt-get-package)
+* [Creating an app that requires apt packages](https://github.com/experimental-platform/platform-configure-script/wiki/Create-an-app-that-requires-apt-packages)
 * [Executing grunt tasks in your Node.js app](https://github.com/experimental-platform/platform-configure-script/wiki/Executing-grunt-tasks-in-your-node.js-app-after-deploy)
 
 ## Contribute
