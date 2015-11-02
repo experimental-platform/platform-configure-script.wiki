@@ -4,4 +4,4 @@ The [Rails example](https://github.com/experimental-platform/rails-hello-world/b
 ## Examples
 
 * [Storing JSON files via node.js](https://github.com/experimental-platform/toilet-status/blob/master/index.js)
-* [MySQL, Apache and PHP](https://github.com/experimental-platform/docker-mysql-apache-php-example)
+* [MySQL, Apache and PHP](https://github.com/experimental-platform/example-docker-mysql-apache-php)
