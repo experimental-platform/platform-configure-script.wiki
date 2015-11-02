@@ -7,7 +7,11 @@
 
 * [Creating an app that requires apt packages](https://github.com/experimental-platform/platform-configure-script/wiki/Create-an-app-that-requires-apt-packages)
 * [Executing grunt tasks in your Node.js app](https://github.com/experimental-platform/platform-configure-script/wiki/Executing-grunt-tasks-in-your-node.js-app-after-deploy)
-* [Using a webcam with node.js](https://github.com/experimental-platform/webcam-example)
+
+## Examples with connected hardware
+
+* [Webcam & node.js](https://github.com/experimental-platform/example-webcam)
+* [Loud speakers & node.js](https://github.com/experimental-platform/example-speaker)
 
 ## Contribute
 
