@@ -1,6 +1,10 @@
 ## Getting Started
 
-* [Basics](https://github.com/experimental-platform/platform-configure-script/wiki/Getting-Started-with-Experimental-Platform)
+* [Persist data](https://github.com/experimental-platform/platform-configure-script/wiki/Persist-data)
+* [SSH into your app](https://github.com/experimental-platform/platform-configure-script/wiki/SSH-into-your-app)
+* [Read logs of your app](https://github.com/experimental-platform/platform-configure-script/wiki/See-logs-of-your-app)
+* [Update your box](https://github.com/experimental-platform/platform-configure-script/wiki/Update-your-box)
+* [Reset your box](https://github.com/experimental-platform/platform-configure-script/wiki/Reset-experimental-platform)
 * [Troubleshooting](https://github.com/experimental-platform/platform-configure-script/wiki/Troubleshooting)
 
 ## Tutorials
