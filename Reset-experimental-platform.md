@@ -1,5 +1,13 @@
 **Please note:** This will delete all apps and their corresponding data.
 
+SSH into your box:
+
+```shell
+ssh platform@your-machine.local # default password is 'geheim'
+```
+
+Then delete some directories and reboot:
+
 ```
 rm -rf /etc/protonet
 rm -rf /data
