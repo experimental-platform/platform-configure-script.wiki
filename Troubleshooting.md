@@ -14,7 +14,7 @@ Now go to the admin UI of your box, there you will be greeted by the setup wizar
 
 ## Deployment of app hangs
 
-If you get this error during deploy:
+If you get this or a similar error during deploy:
 
 ```
 remote: <app-name> is currently being deployed or locked. Waiting...
