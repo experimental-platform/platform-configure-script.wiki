@@ -17,6 +17,11 @@
 * [Webcam & node.js](https://github.com/experimental-platform/example-webcam)
 * [Loud speakers & node.js](https://github.com/experimental-platform/example-speaker)
 
+## Advanced examples
+
+* [CO2 sensor](https://github.com/experimental-platform/example-co2/blob/master/Readme.md)
+* [Recording and repeating radio signals](https://github.com/experimental-platform/radio-test/blob/master/Readme.md)
+
 ## Contribute
 
 * [Mailing list](https://groups.google.com/forum/#!forum/experimental-platform)
