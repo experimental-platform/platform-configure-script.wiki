@@ -11,6 +11,7 @@
 
 * [Creating an app that requires apt packages](https://github.com/experimental-platform/platform-configure-script/wiki/Create-an-app-that-requires-apt-packages)
 * [Executing grunt tasks in your Node.js app](https://github.com/experimental-platform/platform-configure-script/wiki/Executing-grunt-tasks-in-your-node.js-app-after-deploy)
+* [Using FFmpeg in your app](https://github.com/experimental-platform/platform-configure-script/wiki/Using-FFmpeg-in-your-app)
 
 ## Examples with connected hardware
 
