@@ -11,5 +11,5 @@ Then delete some directories and reboot:
 ```
 rm -rf /etc/protonet
 rm -rf /data
-reboot
+sudo reboot
 ```
