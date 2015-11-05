@@ -22,6 +22,7 @@
 
 * [CO2 sensor](https://github.com/experimental-platform/example-co2/blob/master/Readme.md)
 * [Recording and repeating radio signals](https://github.com/experimental-platform/radio-test/blob/master/Readme.md)
+* [Live webcam stream with ffmpeg and node.js](https://github.com/experimental-platform/example-webcam-live-stream)
 
 ## Contribute
 
