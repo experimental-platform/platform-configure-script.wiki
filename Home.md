@@ -17,6 +17,7 @@
 
 * [Webcam & node.js](https://github.com/experimental-platform/example-webcam)
 * [Loud speakers & node.js](https://github.com/experimental-platform/example-speaker)
+* [Voice recognition with a microphone and node.js](https://github.com/experimental-platform/example-voice-recognition)
 
 ## Advanced examples
 
