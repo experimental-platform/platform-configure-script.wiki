@@ -9,7 +9,7 @@ ssh platform@your-machine.local # default password is 'geheim'
 Then delete some directories and reboot:
 
 ```
-rm -rf /etc/protonet
-rm -rf /data
+sudo rm -rf /etc/protonet
+sudo rm -rf /data
 sudo reboot
 ```
