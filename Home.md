@@ -6,6 +6,7 @@
 * [Update your box](https://github.com/experimental-platform/platform-configure-script/wiki/Update-your-box)
 * [Reset your box](https://github.com/experimental-platform/platform-configure-script/wiki/Reset-experimental-platform)
 * [Troubleshooting](https://github.com/experimental-platform/platform-configure-script/wiki/Troubleshooting)
+* [Platform API reference for applications](https://github.com/experimental-platform/platform-configure-script/wiki/Platform-API)
 
 ## Tutorials
 
