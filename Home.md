@@ -16,17 +16,19 @@
 
 ## Examples with connected hardware
 
-* [Webcam & node.js](https://github.com/experimental-platform/example-webcam)
+* [Webcam & Node.JS](https://github.com/experimental-platform/example-webcam)
 * [Webcam & PHP](https://github.com/experimental-platform/example-php-webcam)
-* [Loud speakers & node.js](https://github.com/experimental-platform/example-speaker)
-* [Voice recognition with a microphone and node.js](https://github.com/experimental-platform/example-voice-recognition)
-* [Play a video on Chromecast](https://github.com/experimental-platform/example-chromecast)
+* [Loudspeakers & Node.JS](https://github.com/experimental-platform/example-nodejs-loudspeakers)
+* [Loudspeakers & Ruby on Rails](https://github.com/experimental-platform/example-rails-loudspeakers)
+* [Voice recognition with a microphone and Node.JS](https://github.com/experimental-platform/example-voice-recognition)
+* [Play a video on Chromecast via Node.JS](https://github.com/experimental-platform/example-chromecast)
 
 ## Advanced examples
 
 * [CO2 sensor](https://github.com/experimental-platform/example-co2/blob/master/Readme.md)
 * [Recording and repeating radio signals](https://github.com/experimental-platform/radio-test/blob/master/Readme.md)
 * [Live webcam stream with ffmpeg and node.js](https://github.com/experimental-platform/example-webcam-live-stream)
+* [Jasper voice recognition assistant](https://github.com/experimental-platform/example-dockerfile-jasper)
 
 ## Contribute
 
