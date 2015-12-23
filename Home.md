@@ -16,7 +16,7 @@
 
 ## Examples with connected hardware
 
-* [Webcam & Node.JS](https://github.com/experimental-platform/example-webcam)
+* [Webcam & Node.JS](https://github.com/experimental-platform/example-nodejs-webcam)
 * [Webcam & PHP](https://github.com/experimental-platform/example-php-webcam)
 * [Loudspeakers & Node.JS](https://github.com/experimental-platform/example-nodejs-loudspeakers)
 * [Loudspeakers & Ruby on Rails](https://github.com/experimental-platform/example-rails-loudspeakers)
